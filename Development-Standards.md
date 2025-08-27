@@ -83,7 +83,7 @@ Ensure code quality through collaborative reviews and constructive feedback.
 Define the criteria that must be met to consider a task complete.
 
 ### Criteria
-- ✅ Code was implemented and reviewed by another developer.
+- ✅ Code developed and reviewed with an approved and commented PR.
 - ✅ Functionality was tested and meets all defined acceptance criteria.
 - ✅ Automated tests (if applicable) were created and passed successfully.
 - ✅ The interface was validated according to design requirements.
@@ -98,9 +98,11 @@ Define the criteria that must be met to consider a task complete.
 Define the criteria that must be met to consider a task ready to be worked on.
 
 ### Criteria
-- ✅ Clear and objective description.
-- ✅ Defined acceptance criteria.
-- ✅ Dependencies identified.
-- ✅ Prioritized in the backlog.
-- ✅ Technical requirements documented.
+- ✅ Title and description of the history are comprehensible.
+- ✅ The expected impact is described and validated with the PO.
+- ✅ The user story is short enough to fit in a sprint.
+- ✅ Mockups, flows, or technical documentation available (when necessary).
+- ✅ Development/tests environments ready.
+- ✅ Unit tests and acceptable criteria mapped.
+- ✅ Effort estimation completed.
 
