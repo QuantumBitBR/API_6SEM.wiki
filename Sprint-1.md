@@ -31,6 +31,11 @@ This page summarizes the key information for the current Sprint, including team 
 
 ----
 
+## Wireframe
+
+<img width="835" height="926" alt="image" src="https://github.com/user-attachments/assets/11bddbc7-4ff1-4627-a674-ffd9ad34b564" />
+
+
 ## Definition of Ready (DoR)
 ### Objective
 Define the criteria that must be met to consider a task ready to be worked on.
