@@ -7,15 +7,15 @@ This page summarizes the key information for the current Sprint, including team 
 <table>
   <tr>
     <td><strong>Estimated Team Capacity per Sprint:</strong></td>
-    <td>23 Story Points</td>
+    <td>25 Story Points</td>
   </tr>
   <tr>
     <td><strong>Sprint Goal:</strong></td>
-    <td>Rank 1 and Rank 2 User Stories (total of 13 Story Points)</td>
+    <td>Rank 1, Rank 2 and Rank 3 User Stories (total of 21 Story Points)</td>
   </tr>
   <tr>
     <td><strong>Sprint Forecast (extras, not committed for delivery):</strong></td>
-    <td>Rank 3 User Story (4 Story Points)</td>
+    <td>Rank 4 User Story (4 Story Points)</td>
   </tr>
 </table>
 
@@ -25,9 +25,10 @@ This page summarizes the key information for the current Sprint, including team 
 
 | **Rank** | **Priority** | **User Story** | **Expected Impact** | **Related Requirements** | **Estimate** | **Sprint**
  ------ | ------------------------- |  ------------------------- | ------------------------ | ----- |  ----- | ----|
-1 | High | As a support manager, I want to receive quantitative insights from the historical knowledge base so that I can make better strategic decisions without relying on complex dashboards.| Improved decision-making for support management through actionable insights, reducing reliance on complex dashboards and increasing strategic efficiency. | FR6 | 8 | 1
-2 | High | As an administrator, I want data to be processed and stored anonymously before use to ensure LGPD compliance.                                           | Ensures compliance with LGPD by anonymizing data, reducing legal risks and building trust with stakeholders. | FR2 | 5 | 1
-3| High | As a user, I want to search tickets by keywords to quickly find old tickets.                                                               | Faster access to historical tickets, reducing time spent searching for solutions and increasing user productivity. | FR1 | 4 | 1
+1 | High | As a support manager, I want to receive quantitative insights from the historical knowledge base regarding ticket counts by company, product, status, and category, so that I can make better strategic decisions without relying on complex dashboards.| Improved decision-making for support management through actionable insights, reducing reliance on complex dashboards and increasing strategic efficiency. | FR5 | 8 | 1
+2 | High | As an administrator, I want data to be processed and stored anonymously before use to ensure LGPD compliance.                                           | Ensures compliance with LGPD by anonymizing data, reducing legal risks and building trust with stakeholders. | FR2 | 7 | 1
+3 | High | As an administrator, I want to anonymize user data upon deletion requests so that personal information is protected while ensuring compliance with LGPD. | Protect personal data, ensure LGPD compliance, and maintain trust while allowing anonymized data analysis. | FR04 | 6 | 1
+4| High | As a user, I want to search tickets by keywords to quickly find old tickets.                                                               | Faster access to historical tickets, reducing time spent searching for solutions and increasing user productivity. | FR1 | 4 | 1
 
 ----
 
