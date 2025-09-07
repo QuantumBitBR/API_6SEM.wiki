@@ -36,15 +36,21 @@ This page summarizes the key information for the current Sprint, including team 
 <img width="835" height="926" alt="image" src="https://github.com/user-attachments/assets/11bddbc7-4ff1-4627-a674-ffd9ad34b564" />
 
 
-## Definition of Ready (DoR)
+## Definition of Ready (DoR) 
 ### Objective
 Define the criteria that must be met to consider a task ready to be worked on.
 
-### Criteria
+### Criteria - User Story
 - ✅ Title and description of the history are comprehensible.
 - ✅ The expected impact is described and validated with the PO.
 - ✅ The user story is short enough to fit in a sprint.
-- ✅ Mockups, flows, or technical documentation available (when necessary).
-- ✅ Development/tests environments ready.
-- ✅ Unit tests and acceptable criteria mapped.
+- ✅ Effort estimation completed.
+
+
+### Criteria - Tasks
+- ✅ Title and description of the tasks are comprehensible.
+- ✅ Design and mockups are available - (Front-end).
+- ✅ Detailed business rules (text or diagram).
+- ✅ Data model available (Back-end).
+- ✅ Test strategy defined (Back-end).
 - ✅ Effort estimation completed.
