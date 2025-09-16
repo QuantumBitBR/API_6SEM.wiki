@@ -21,6 +21,8 @@ QB-123-feat(login): adds authentication with Google
   - `ci`: CI configuration changes.
   - `misc`: Other types of changes.
   - `style`: Code style or formatting changes.
+  - `hotfix`: Production fix.
+
 
 ### Branch Naming
 Maintain a consistent pattern when creating branches.
