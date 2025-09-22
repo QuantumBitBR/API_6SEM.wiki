@@ -9,7 +9,7 @@ QB-123-feat(login): adds authentication with Google
 
 ### Guidelines
 - Always use lowercase letters.
-- Follow the pattern `QB-{task-number}-{type}: {message}`.
+- Follow the pattern `QB-{task-number}-{type}(scope): {message}`.
 - Write commit messages in English.
 - Acceptable commit types:
   - `feat`: New feature.
