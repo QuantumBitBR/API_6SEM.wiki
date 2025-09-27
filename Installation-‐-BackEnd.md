@@ -18,7 +18,7 @@ Follow the steps below to set up the environment and install the necessary depen
 
 2. **Environment Variables**
 
-   You will needed to add the following environment variables:
+   You will needed to add the following environment variables (replace for real values):
 
    ```properties
    BONSAI_URL = https://1234@database-search.bonsaisearch.net:123
