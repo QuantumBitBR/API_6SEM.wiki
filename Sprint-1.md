@@ -60,4 +60,4 @@ Define the criteria that must be met to consider a task ready to be worked on.
 
 ## Burndown
 
-<img width="1430" height="702" alt="image" src="https://github.com/user-attachments/assets/da7731bb-fa91-47cc-9a42-1a0bbe96b0fa" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/da7731bb-fa91-47cc-9a42-1a0bbe96b0fa" />
