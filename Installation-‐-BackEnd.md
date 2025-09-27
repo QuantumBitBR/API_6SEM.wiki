@@ -26,6 +26,7 @@ Follow the steps below to set up the environment and install the necessary depen
    DB_URL = 12.345.678.90
    DB_USERNAME = user
    DB_PASSWORD = password1234
+   SECRET_KEY = secretkey
    ```
 
 
