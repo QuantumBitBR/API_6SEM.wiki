@@ -1,0 +1,54 @@
+# Sprint Overview
+
+This page summarizes the key information for the current Sprint, including team capacity, sprint goals, forecasted work, and the detailed sprint backlog. Use this as a reference to track progress and priorities throughout the Sprint.
+
+-----
+
+<table>
+  <tr>
+    <td><strong>Estimated Team Capacity per Sprint:</strong></td>
+    <td>20 Story Points</td>
+  </tr>
+  <tr>
+    <td><strong>Sprint Goal:</strong></td>
+    <td>Rank 1 and Rank 2 User Stories (total of 15 Story Points)</td>
+  </tr>
+  <tr>
+    <td><strong>Sprint Forecast (extras, not committed for delivery):</strong></td>
+    <td>Rank 3 User Story (5 Story Points)</td>
+  </tr>
+</table>
+
+----
+
+## Sprint Backlog
+
+| **Rank** | **Goal / Forecast** | **User Story** | **Expected Impact** | **Related Requirements** | **Estimate** | **Sprint**
+ ------ | ------------------------- |  ------------------------- | ------------------------ | ----- |  ----- | ----|
+1 | Goal| As a user, I want to receive quantitative insights from the historical database on ticket quantities by department, SLAPlan and priorities so that I can make better strategic decisions without relying on dashboards.| expected impact | FR4 | 6 | 2
+2 | Goal| As a user, I want the system to use artificial intelligence to analyze the history of tickets for each product, so that patterns, trends, and peaks in complaint or incident volumes are automatically identified.| expected impact | FR6 | 9 | 2
+3 | Forecast | As a user, I want to filter the dashboards by periods and flags such as company, product, status, priority, categories, and subcategories, so that I can quickly analyze specific scenarios, identify patterns, and make better data-driven decisions. | expected impact | FR4 | 5 | 2
+
+
+----
+
+## Definition of Ready (DoR) 
+### Objective
+Define the criteria that must be met to consider a task ready to be worked on.
+
+### Criteria - User Story
+- ✅ Title and description of the history are comprehensible.
+- ✅ The expected impact is described and validated with the PO.
+- ✅ The user story is short enough to fit in a sprint.
+- ✅ Effort estimation completed.
+
+
+### Criteria - Tasks
+- ✅ Title and description of the tasks are comprehensible.
+- ✅ Design and mockups are available - (Front-end).
+- ✅ Detailed business rules (text or diagram).
+- ✅ Data model available (Back-end).
+- ✅ Test strategy defined (Back-end).
+- ✅ Effort estimation completed.
+
+----
