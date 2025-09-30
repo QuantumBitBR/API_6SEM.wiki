@@ -7,15 +7,15 @@ This page summarizes the key information for the current Sprint, including team 
 <table>
   <tr>
     <td><strong>Estimated Team Capacity per Sprint:</strong></td>
-    <td>20 Story Points</td>
+    <td>28 Story Points</td>
   </tr>
   <tr>
     <td><strong>Sprint Goal:</strong></td>
-    <td>Rank 1 and Rank 2 User Stories (total of 15 Story Points)</td>
+    <td>Rank 1, Rank 2 and Rank 3 User Stories (total of 20 Story Points)</td>
   </tr>
   <tr>
     <td><strong>Sprint Forecast (extras, not committed for delivery):</strong></td>
-    <td>Rank 3 User Story (5 Story Points)</td>
+    <td>Rank 4 User Story (8 Story Points)</td>
   </tr>
 </table>
 
