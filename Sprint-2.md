@@ -27,7 +27,8 @@ This page summarizes the key information for the current Sprint, including team 
  ------ | ------------------------- |  ------------------------- | ------------------------ | ----- |  ----- | ----|
 1 | Goal| As a user, I want to receive quantitative insights from the historical database on ticket quantities by department, SLAPlan and priorities so that I can make better strategic decisions without relying on dashboards.| expected impact | FR4 | 6 | 2
 2 | Goal| As a user, I want the system to use artificial intelligence to analyze the history of tickets for each product, so that patterns, trends, and peaks in complaint or incident volumes are automatically identified.| expected impact | FR6 | 9 | 2
-3 | Forecast | As a user, I want to filter the dashboards by periods and flags such as company, product, status, priority, categories, and subcategories, so that I can quickly analyze specific scenarios, identify patterns, and make better data-driven decisions. | expected impact | FR4 | 5 | 2
+3 | Goal | As a user, I want to filter the dashboards by periods and flags such as company, product, status, priority, categories, and subcategories, so that I can quickly analyze specific scenarios, identify patterns, and make better data-driven decisions. | expected impact | FR4 | 5 | 2
+4 | Forecast | As a user, I want to apply predefined filters in the ticket search, such company, product, status, priority, category, and subcategory, so that I can reduce search time, focus only on the most relevant cases, and avoid manually configuring filters every time I perform an analysis. | expected impact | FR4 | 8 | 2
 
 
 ----
