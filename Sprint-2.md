@@ -49,7 +49,6 @@ Define the criteria that must be met to consider a task ready to be worked on.
 - ✅ Design and mockups are available - (Front-end).
 - ✅ Detailed business rules (text or diagram).
 - ✅ Data model available (Back-end).
-- ✅ Test strategy defined (Back-end).
 - ✅ Effort estimation completed.
 
 ----
