@@ -52,3 +52,8 @@ Define the criteria that must be met to consider a task ready to be worked on.
 - ✅ Effort estimation completed.
 
 ----
+
+## Burndown
+
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/4d73d539-ad87-4a1b-b6c7-923297822a9d" />
+
