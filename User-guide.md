@@ -31,6 +31,7 @@
 <img width="1000" height="480" alt="image" src="https://github.com/user-attachments/assets/b274457b-a1ee-4020-8f88-a168acbb02df" />
 
 ### 5. Predict Data with Artificial Intelligence
+> In this section, the user has access to the product trend analysis, with filtering options by number of forecasts, frequency, and product. Additionally, the user can refer to the chart manual to better understand its functionality and ways to interact with it.
 
 <img width="1000" height="480" alt="image" src="https://github.com/user-attachments/assets/91197d40-cc13-401b-b49e-637e0492adff" />
 
