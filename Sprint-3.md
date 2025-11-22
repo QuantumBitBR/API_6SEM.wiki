@@ -57,5 +57,5 @@ Link: <a href="https://github.com/QuantumBitBR/API_6SEM/blob/main/Videos/Sprint3
 ----
 
 ## Burndown
-<img width="1524" height="668" alt="image" src="https://github.com/user-attachments/assets/83a92229-d87e-450a-8154-fd5742ad0dfb" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/eb71980a-1fab-4809-86c2-0f5d8367795b" />
 
