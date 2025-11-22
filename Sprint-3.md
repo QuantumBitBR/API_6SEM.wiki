@@ -54,6 +54,7 @@ Define the criteria that must be met to consider a task ready to be worked on.
 ### Video
 
 Link: <a href="https://github.com/QuantumBitBR/API_6SEM/blob/main/Videos/Sprint3.mp4">Clique aqui</a>
+
 ----
 
 ## Burndown
