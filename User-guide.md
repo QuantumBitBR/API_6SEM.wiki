@@ -1,4 +1,4 @@
-## This document helps the user understand how to use the system
+ ## This document helps the user understand how to use the system
 
 1. Login.
 2. History Dashboards.
@@ -8,7 +8,7 @@
 6. User Management.
 7. User Profile.
 8. Related Tickets.
-9.Reporting.
+9. Reporting.
 
 ### 1. Login
 
