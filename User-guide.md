@@ -1,17 +1,14 @@
 ## This document helps the user understand how to use the system
 
-1. Login
-2. History Dashboards
-3. Manage Companies and Delete Users
-4. Search Tickets
-5. Predict Data with Artificial Intelligence
-6. User Management
-7. User Profile
-8. Related Tickets
-9.Reporting
-
-
-
+1. Login.
+2. History Dashboards.
+3. Manage Companies and Delete Users.
+4. Search Tickets.
+5. Predict Data with Artificial Intelligence.
+6. User Management.
+7. User Profile.
+8. Related Tickets.
+9.Reporting.
 
 ### 1. Login
 
